@@ -1,0 +1,121 @@
+/* พื้นหลังและฟอนต์ของหน้าเว็บ */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+#tleTextarea {
+  padding: 2px 4px;
+  margin: 0;
+  text-indent: 0;
+  text-align: left;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+/* หัวข้อ */
+h2 {
+  text-align: center;
+  color: #004080;
+  user-select: none;
+}
+
+/* ฟอร์ม */
+form#astroForm {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  padding: 20px 25px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  user-select: none;
+}
+
+form#astroForm label {
+  display: block;
+  margin: 12px 0 6px 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+form#astroForm input[type="text"],
+form#astroForm input[type="number"],
+form#astroForm input[type="date"] {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+form#astroForm input[type="text"]:focus,
+form#astroForm input[type="number"]:focus,
+form#astroForm input[type="date"]:focus {
+  outline: none;
+  border-color: #007acc;
+}
+
+/* กลุ่มข้อมูลดาวเทียม */
+.star-group {
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+/* ปุ่มคำนวณ */
+form#astroForm button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form#astroForm button:hover {
+  background-color: #005c99;
+}
+
+/* ตารางผลลัพธ์ */
+#altitudeTable {
+  width: 50%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 800px;
+  margin: auto;
+}
+
+#altitudeTable th,
+#altitudeTable td {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  background-color: #fafafa;
+  transition: background-color 0.3s ease;
+}
+
+#altitudeTable thead th {
+  background-color: #007acc;
+  color: white;
+  font-weight: 700;
+}
+
+/* ไฮไลท์แถวเมาส์ชี้ */
+#altitudeTable tbody tr:hover {
+  background-color: #e6f0fa;
+}

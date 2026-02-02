@@ -1,0 +1,29 @@
+{
+  "latitude": 18.85249,
+  "longitude": 98.95748,
+  "timezone": "Asia/Bangkok",
+  "utc_time": "2026-02-02 06:45:35 UTC",
+  "local_time": "2026-02-02 13:45:35 +07",
+  "satellites": [
+    {
+      "name": "HST",
+      "altitude": -34.178138,
+      "azimuth": 253.395496,
+      "distance_km": 7961.413,
+      "omm": {
+        "OBJECT_NAME": "HST",
+        "OBJECT_ID": 20580,
+        "EPOCH": "2025-07-29T10:31:05Z",
+        "MEAN_MOTION": 0.06657134190187765,
+        "ECCENTRICITY": 0.0001883,
+        "INCLINATION": 28.4679,
+        "RA_OF_ASC_NODE": 118.4409,
+        "ARG_OF_PERICENTER": 192.9181,
+        "MEAN_ANOMALY": 167.1366,
+        "BSTAR": 0.00023659,
+        "MEAN_MOTION_DOT": 1.9453148954520133e-10,
+        "MEAN_MOTION_DDOT": 0.0
+      }
+    }
+  ]
+}

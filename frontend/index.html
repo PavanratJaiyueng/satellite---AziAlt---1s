@@ -1,0 +1,94 @@
+<!-- <!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>คำนวณตำแหน่งดาวเทียม</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Azimuth Altitude ของดาวเทียม</h2>
+
+  <form id="satelliteForm">
+    <label>Latitude:
+      <input type="number" step="0.000001" name="lat" required />
+    </label>
+    <label>Longitude:
+      <input type="number" step="0.000001" name="lon" required />
+    </label>
+    <label>วันที่ (YYYY-MM-DD):
+      <input type="date" name="date" required />
+    </label>
+
+    <h3></h3>
+    <label for="tleTextarea">TLE :</label><br />
+    <textarea id="tleTextarea" name="tleTextarea" rows="12" cols="70" required></textarea><br />
+
+    <button type="submit">คำนวณ</button>
+  </form>
+
+  <table id="altitudeTable">
+    <thead>
+      <tr id="tableHeader"></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>คำนวณตำแหน่งดาวเทียม</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Azimuth Altitude ของดาวเทียม</h2>
+
+  <form id="satelliteForm">
+    <label>Latitude:
+      <input type="number" step="0.000001" name="lat" required value="18.85249" />
+    </label>
+    <label>Longitude:
+      <input type="number" step="0.000001" name="lon" required value="98.95748" />
+    </label>
+    <label>วันที่ (YYYY-MM-DD):
+      <input type="date" name="date" required />
+    </label>
+
+    <h3></h3>
+    <label for="tleTextarea">TLE :</label><br />
+    <textarea id="tleTextarea" name="tleTextarea" rows="12" cols="70" required>
+HST                     
+1 20580U 90037B   25210.43824978  .00006420  00000+0  23659-3 0  9998
+2 20580  28.4679 118.4409 0001883 192.9181 167.1366 15.25702771739142
+    </textarea><br />
+
+    <button type="submit">คำนวณ</button>
+  </form>
+
+  <table id="altitudeTable">
+    <thead>
+      <tr id="tableHeader"></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script>
+    // ตั้งค่าวันที่วันนี้ใน input[type=date] อัตโนมัติ
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.querySelector('input[name="date"]');
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.value = today;
+      dateInput.min = today;
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
